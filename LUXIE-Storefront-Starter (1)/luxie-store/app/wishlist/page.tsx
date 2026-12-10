@@ -1,0 +1,1 @@
+import Header from '@/components/header';export default function Wishlist(){return <><Header/><main className=\"page\"><h1 className=\"serif\" style={{fontSize:48}}>Wishlist</h1><p className=\"muted\">Sign-in and persistent wishlist are pending Supabase Auth and database setup.</p></main></>}

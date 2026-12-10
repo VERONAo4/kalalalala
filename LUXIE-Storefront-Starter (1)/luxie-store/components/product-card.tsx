@@ -1,0 +1,2 @@
+import Link from 'next/link';import {Product} from '@/data/products';
+export default function ProductCard({product}:{product:Product}){return <Link className=\"product-card\" href={`/product/${product.id}`}><div className=\"product-image\"><img src={product.image} alt={product.name}/></div><div className=\"product-info\"><div className=\"tag\">{product.category.toUpperCase()}</div><h3>{product.name}</h3><p>₹{product.price.toLocaleString('en-IN')}</p></div></Link>}
